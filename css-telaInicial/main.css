@@ -45,6 +45,7 @@ main article a.btn {
   border: none;
   padding: 10px;
   border-radius: 10px;
+  margin-bottom: 0.25rem;
   background-color: #161616;
   color: #00e0ff;
   cursor: pointer;
