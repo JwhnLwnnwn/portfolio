@@ -11,7 +11,7 @@ main section .grid-container {
 }
 
 .grid-container .grid img {
-  max-width: 80%;
+  max-width: 100%;
   height: auto;
   display: block;
   border-radius: 8px;

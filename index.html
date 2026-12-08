@@ -6,9 +6,6 @@
   <meta charset="UTF-8" />
   <meta name="viewport"
     content="width=device-width, initial-scale=1.0" />
-
-  <link rel="preload" as="image"
-    href="https://raw.githubusercontent.com/JwhnLwnnwn/portfolio/main/img/animacoes/MortedeHaku.gif" />
   <!--Esse é o título do meu site-->
   <title>Portfólio</title>
   <!--Estou unindo o meu html ao meu CSS (Tela Inicial)-->
@@ -16,6 +13,8 @@
     href="./css-telaInicial/reset.css" />
   <link rel="stylesheet"
     href="./css-telaInicial/footer.css" />
+  <link rel="stylesheet"
+    href="../css-header/header.css">
   <link rel="stylesheet"
     href="./css-telaInicial/main.css" />
 
@@ -98,6 +97,19 @@
 <!--A parte visível do html-->
 
 <body>
+
+  <header>
+    <b>
+      <h1>Olá!</h1>
+    </b>
+    <nav>
+      <a href="./projetos/animacoes.html"
+        class="btn">Artes e animações <img
+          src="../img/icones/icone2.png"
+          alt=""></a>
+    </nav>
+  </header>
+
   <!--Principal (fica no meio)-->
   <main>
     <div class="bg-gif"></div>
@@ -144,8 +156,6 @@
                 class="fa-brands fa-itch-io"></i>
             </a>
           </div>
-          <!--figcaption é apenas a legenda-->
-          <!--O que é esse alt?-->
         </figure>
 
         <article class="art-sobre">
@@ -154,7 +164,7 @@
             Designer e artista digital
             focado em UI/UX, animação,
             criação de
-            assets e com conhecimento
+            assets, em vetor e pixel art, e com conhecimento
             prático de HTML e
             CSS.<br /><br />
 
@@ -170,26 +180,19 @@
           </p>
 
           <article class="producoes">
-            <h2>Animações</h2>
-            <p>Clique nos botões abaixo
-              para navegar</p>
+            <h2>Artes</h2>
+            <p>Clique no botão abaixo para
+              ver as artes</p>
           </article>
 
           <!--Elementos secundários (está dentro de section, junto de article)-->
 
           <section class="ilustracoes">
-            <!--Botões-->
-            <a href="./projetos/vetorial.html"
-              class="btn">Vetorial</a>
-            <!--<a href="./projetos/pixelArt.html"
-              class="btn">Pixel Arts</a>-->
             <a href="./projetos/animacoes.html"
-              class="btn">Pixel Art -
-              Animação</a>
-            <a href="./projetos/pixelArt.html"
-              class="btn">Pixel Art</a>
-            <a href="./projetos/modelos3d.html"
-              class="btn">3D</a>
+              class="btn">Artes e animações
+              <img
+                src="../img/icones/icone2.png"
+                alt=""></a>
           </section>
 
           <section class="techs"
@@ -207,7 +210,7 @@
               </li>
 
               <li class="card"
-                title="Affinity Designer">
+                title="Aseprite">
                 <img
                   src="img/techs/aseprite.png"
                   alt="Aseprite" />
@@ -247,7 +250,12 @@
                   src="img/techs/affinity.png"
                   alt="Affinity" />
               </li>
-
+              <li class="card"
+                title="HTML">
+                <img
+                  src="img/techs/html.png"
+                  alt="Affinity" />
+              </li>
               <li class="card"
                 title="CSS3">
                 <i class="devicon-css3-plain colored"
@@ -324,7 +332,8 @@
           <p>
             Com outras 4 integrantes,
             colaborei no desenvolvimento do
-            protótipo mobile Cuidô, um aplicativo
+            protótipo mobile Cuidô, um
+            aplicativo
             de apoio prático e emocional
             para cuidadores lidando com o
             tratamento oncológico
@@ -341,90 +350,6 @@
       </div>
     </section>
 
-   <!-- <section class="destaques">
-      <div class="destaques-grid">
-        <div class="grid-item">
-          <div class="imgs">
-            <img
-              aria-label="Imagem dentro do laboratório interno do simulador"
-              src="assets/redesign/vrsl/interno-game.jfif"
-              alt="" />
-            <img
-              aria-label="Roteiro universal desenvolvido para planejamento de aulas"
-              src="assets/redesign/vrsl/Roteiro.png"
-              alt="" />
-          </div>
-          <h3>
-            <a href="https://github.com/grei-ufc/vrslab"
-              target="_blank"
-              rel="noopener noreferrer">Simulador
-              VSRL (GREI)</a>
-          </h3>
-          <p>
-            Com outros 5 integrantes,
-            colaborei na reformulação dos
-            elementos
-            UI e UX do simulador Virtual
-            Reality Substation, onde
-            participei
-            da documentação, gestão,
-            articulação com o cliente e
-            interna,
-            colaborei com o UI Design e na
-            produção de assets adaptados.
-            <br />
-            <a href="https://github.com/grei-ufc/vrslab"
-              target="_blank"
-              rel="noopener noreferrer">Saiba
-              mais sobre o projeto</a>
-          </p>
-        </div>
-      </div>
-    </section>
-
-      <section class="destaques">
-        <div class="destaques-grid">
-          <div class="grid-item">
-            <div class="imgs">
-              <img
-                aria-label="Imagem dos fluxos de usuário e telas"
-                src="assets/redesign/buscape/Capa-1.png"
-                alt=""
-              />
-
-              <img
-                aria-label="Imagem dos fluxos de usuário e telas"
-                src="assets/redesign/buscape/personalidade.PNG"
-                alt=""
-              />
-            </div>
-            <h3>
-              <a
-                href="https://www.figma.com/proto/mFbaZYDXiGj6WixKamEZ5P/DIG---Buscap%C3%A9?page-id=51%3A2&node-id=51-3&viewport=897%2C113%2C0.27&t=022UwLwcSSwI8bTb-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=51%3A3"
-                target="_blank"
-                rel="noopener noreferrer"
-                >Processo analítico-criativo do site Buscapé</a
-              >
-            </h3>
-            <p>
-              Em dupla, realizamos um estudo de caso do site atual do Buscapé,
-              apontamos possíveis problemas de usabilidade e propusemos soluções
-              para melhorar a experiência do usuário. Desenvolvemos um redesign
-              focado na clareza da navegação, acessibilidade e consistência
-              visual.
-
-              <br />
-              <a
-                href="https://www.figma.com/deck/x0rDChR4dxTuPwAOjlcOaZ"
-                target="_blank"
-                rel="noopener noreferrer"
-                >Saiba mais sobre o projeto</a
-              >
-            </p>
-          </div>
-        </div>
-      </section>
--->
     <section class="destaques">
       <h2>Game Dev Journey</h2>
       <div class="destaques-grid">
@@ -492,49 +417,6 @@
         </div>
       </div>
     </section>
-    <!--
-    <section class="destaques">
-      <div class="destaques-grid">
-        <h2>DEV Bits</h2>
-        <div class="grid-item">
-          <div class="imgs">
-            <img
-              aria-label="Thumbnail do projeto dev bits"
-              src="assets/devbits/armamentos/thumb.png"
-              alt="" />
-
-            <img
-              aria-label="Thumbnail do projeto dev bits"
-              src="assets/devbits/armamentos/showcase.png"
-              alt="" />
-          </div>
-          <h3> <a href="" target="_blank"
-              rel="noopener noreferrer">Coletânea
-              de animações -
-              Armamentos</a></h3>
-          <p>
-            Criei uma coletânea de
-            animações, para a coleção Dev
-            Bits, que
-            inclui disparo e recarregamento
-            de armas. Foquei na
-            consistência
-            visual, realismo, ritmo,
-            unicidade das peças
-            selecionadas e
-            sentido de progressão em cada
-            nova entrada quando comparada a
-            anterior.
-            <br />
-            <a href="https://youtu.be/P9iDrbY73UY"
-              target="_blank"
-              rel="noopener noreferrer">Confira
-              o vídeo desse projeto Dev
-              Bits</a>
-          </p>
-        </div>
-      </div>
-    </section>-->
 
     <div class="contact-footer"
       id="contact">
