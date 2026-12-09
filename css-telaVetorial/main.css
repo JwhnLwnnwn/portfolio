@@ -19,6 +19,7 @@ main section .grid-container {
   height: auto;
   border-radius: 8px;
   padding: 6px;
+    margin: 0 auto;
 }
 
 .grid {
