@@ -11,6 +11,28 @@ header {
   top: 0;
 }
 
+.btn {
+  display: inline-flex;
+  align-items: center;
+  border: none;
+  gap: 0.5rem;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 0.25rem;
+  background-color: #161616;
+  color: #00e0ff;
+  cursor: pointer;
+  text-decoration: none;
+  transition:
+    box-shadow 0.4s ease-in-out,
+    transform 0.3s ease;
+}
+
+header nav a.btn:hover {
+  transform: scale(1.04);
+  box-shadow: 0 0 4px #00e0ff;
+}
+
 header h1 {
   font-size: 2rem;
   font-weight: 200;
